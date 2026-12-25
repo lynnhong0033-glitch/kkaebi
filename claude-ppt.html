@@ -1,0 +1,60 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>클로드 PPT, AI 티 안 나게 만들기 · 깨비AI</title><meta name="description" content="클로드에 미리캔버스를 연결하는 순서와 복사해서 쓰는 요청 문장, 템플릿 고르는 법. 깨비AI 무료 가이드."><meta property="og:title" content="클로드 PPT, AI 티 안 나게 만들기"><meta property="og:description" content="미리캔버스 연결 순서와 복사해서 쓰는 요청 문장"><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9fc;color:#172337;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:780px;margin:auto;padding:48px 20px 70px}h1{font-size:clamp(32px,7vw,50px);line-height:1.22;letter-spacing:-1.8px;margin:0 0 16px}h2{font-size:25px;line-height:1.4;letter-spacing:-.8px;margin:0 0 10px}h3{font-size:18px;margin:26px 0 4px}p{color:#526078;margin:0 0 14px}a{color:#2563eb;text-underline-offset:3px}
+section{background:#fff;padding:28px;margin:18px 0;border:1px solid #e2e8f0;border-radius:18px;scroll-margin-top:90px}ol,ul{margin:0 0 14px;padding-left:22px;color:#33415a}li{margin:8px 0}b{color:#172337}
+.btn,.copy{display:inline-block;border:0;border-radius:10px;padding:12px 20px;min-height:46px;background:#2563eb;color:#fff;text-decoration:none;font:700 15px/1.5 inherit;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer}.btn:hover,.copy:hover{background:#1d4fd1}.btn:focus-visible,.copy:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.box{background:#f3f6fc;border-radius:12px;padding:18px;margin:10px 0 16px}.box pre{margin:0 0 14px;white-space:pre-wrap;font:15px/1.75 inherit;font-family:inherit;color:#172337}.box code{display:block;font:600 16px/1.6 ui-monospace,Menlo,monospace;margin-bottom:12px}
+.note{background:#fff6d6;border-radius:12px;padding:16px 18px;color:#5b4a12}.note b{color:#3f3208}.pic{width:100%;height:auto;display:block;border-radius:12px;border:1px solid #e2e8f0;margin:6px 0 8px}small{color:#64748b;font-size:13px}
+details{border-top:1px solid #e2e8f0;padding:14px 0}details:last-of-type{border-bottom:1px solid #e2e8f0}summary{font-weight:700;cursor:pointer}details p{margin:8px 0 0}
+aside{text-align:center;padding:34px 16px}.kakao{background:#fee500;color:#222}.kakao:hover{background:#f5db00}.more{display:block;margin-top:18px}footer{font-size:13px;color:#64748b;border-top:1px solid #dbe2ec;padding-top:20px}
+.site-nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(20px,calc((100% - 1000px)/2));background:#fffffff5;border-bottom:1px solid #e2e8f0;font-weight:600;font-size:14px}.site-nav a{color:#475569;text-decoration:none;white-space:nowrap}.site-nav .site-brand{font-size:21px;font-weight:900;color:#2563eb;display:inline-flex;align-items:center;gap:7px}.site-nav>div{display:flex;gap:24px}
+@media(max-width:520px){main{padding:32px 16px 60px}section{padding:22px 18px}h2{font-size:22px}.site-nav{flex-wrap:wrap;padding:12px 16px;gap:10px}.site-nav>div{width:100%;justify-content:space-between;gap:8px}.site-nav .site-brand{font-size:18px}.site-nav a{font-size:13px}}
+</style></head><body>
+<nav class="site-nav" aria-label="주 메뉴"><a class="site-brand" href="/"><img src="/kkaebi-mascot.png" alt="" width="32" height="32">깨비AI</a><div><a href="/">홈</a><a href="/resources.html">자료실</a><a href="/notes.html">깨비 노트</a><a href="/#games">프로그램</a><a href="https://open.kakao.com/o/pBGckOQi" target="_blank" rel="noopener noreferrer">무료 AI 스터디 ↗</a></div></nav>
+<main><header><h1>클로드 PPT,<br>AI 티 안 나게 만들기</h1><p>댓글에 ‘PPT’ 남기고 오셨죠?<br>클로드에 미리캔버스를 연결하면, AI가 그리는 대신 디자이너가 만든 템플릿에 내 내용을 채워요. 연결부터 마무리까지 그대로 따라 해보세요.</p><a class="btn" href="#connect">연결부터 시작하기</a></header>
+
+<section><h2>왜 AI 티가 날까요?</h2><img class="pic" src="/claude-ppt-example.jpg" alt="클로드가 만든 PPT 예시. 둥근 카드 세 개가 나란히 놓여 있다" width="1200" height="675"><small>클로드에게 만들게 한 예시예요.</small><ul style="margin-top:14px"><li>글자는 기본 고딕 하나</li><li>장마다 달라지는 색</li><li>둥근 카드 3개 나란히</li></ul><p>처음부터 새로 그리게 하면 이런 모양이 자주 나와요. 그래서 시작점을 템플릿으로 바꾸는 거예요.</p></section>
+
+<section id="connect"><h2>1. 클로드에 미리캔버스 연결하기</h2><p>처음 한 번만 하면 돼요. 클로드 무료 요금제도, 미리캔버스 무료 요금제도 연결할 수 있어요.</p>
+<h3>먼저 이 방법으로 해보세요</h3><ol><li>클로드의 <b>플러그인</b>에서 <b>MiriCanvas</b>를 검색하고 <b>추가</b>를 눌러요.</li><li>미리캔버스에 로그인하고, 디자인을 저장할 워크스페이스를 고른 뒤 <b>허용</b>을 눌러요.</li></ol>
+<h3>검색에 안 나오면 직접 추가해요</h3><ol><li>클로드 왼쪽 메뉴 <b>사용자 지정 → 커넥터</b>로 가요.</li><li>오른쪽 위 <b>+ 추가 → 커스텀 커넥터 추가</b>를 눌러요.</li><li>이름에 <b>MiriCanvas</b>, 주소에 아래 주소를 넣고 <b>계속</b>을 눌러요.</li></ol><div class="box"><code id="url">https://mcp.miricanvas.com/mcp</code><button class="copy" data-copy="url">주소 복사</button></div><ol start="4"><li>미리캔버스에 로그인하고 <b>허용</b>을 누르면 끝이에요.</li></ol>
+<p>커넥터에서 MiriCanvas를 열었을 때 <b>연결 해제</b> 버튼이 보이면 잘 연결된 거예요.</p>
+<div class="note"><b>무료 회원이라면</b> 처음 연결할 때 미리캔버스 Pro를 7일 동안 써볼 수 있어요. 무료 워크스페이스를 골라야 하고, 끝나도 자동 결제되지 않아요. 출시 기념 혜택이라 일찍 끝날 수 있어요.</div></section>
+
+<section><h2>2. 누구한테 보여줄지 먼저 쓰기</h2><p>팀장님 보고용인지 고객 제안용인지에 따라 어울리는 템플릿도, 문장도 달라져요. 아래 문장에서 대괄호만 바꿔서 보내세요.</p>
+<h3>처음부터 만들 때</h3><div class="box"><pre id="p1">미리캔버스로 발표자료 만들어줘.
+
+보여줄 사람: [팀장님 / 고객사 담당자 / 신입사원]
+목적: [예: 다음 분기 예산을 승인받기]
+주제: [주제]
+분량: [예: 8장]
+꼭 들어갈 내용:
+- [내용 1]
+- [내용 2]
+- [내용 3]
+
+한 장에는 한 가지 이야기만 담아줘.
+내가 주지 않은 숫자나 사례는 지어내지 말고 [확인 필요]라고 써줘.</pre><button class="copy" data-copy="p1">문장 복사</button></div>
+<h3>표나 숫자가 많을 때</h3><div class="box"><pre id="p2">미리캔버스로 [월간 실적 보고] 발표자료 만들어줘.
+보여줄 사람은 [팀장님]이고, 표와 차트가 많이 들어가.
+표지보다 표 페이지와 차트 페이지가 있는 템플릿 위주로 찾아줘.
+
+넣을 숫자:
+[표를 그대로 붙여넣기]</pre><button class="copy" data-copy="p2">문장 복사</button></div>
+<h3>클로드와 이미 내용을 정리했을 때</h3><div class="box"><pre id="p3">지금까지 정리한 내용으로 미리캔버스에서 발표자료 만들어줘.
+보여줄 사람은 [고객사 담당자]야.</pre><button class="copy" data-copy="p3">문장 복사</button></div></section>
+
+<section><h2>3. 템플릿은 속 페이지를 보고 고르기</h2><p>요청하면 템플릿 6개를 추천해줘요. 표지가 예쁜 것보다 내 내용이 들어갈 페이지가 있는지가 더 중요해요.</p><ol><li>썸네일 오른쪽 위 아이콘을 눌러 <b>전체 페이지</b>를 펼쳐봐요.</li><li>내 내용에 필요한 페이지가 있는지 확인해요.<br><small>숫자 비교는 표, 추이는 차트, 일정은 순서도, 제안은 전후 비교</small></li><li>없으면 <b>다른 스타일로 찾기</b>를 눌러 새로 추천받아요.</li><li><b>선택한 템플릿으로 만들기</b>를 누르고 몇 분 기다려요.</li></ol><p>이때 “이 프롬프트를 실행하기 전에 주의하세요”라는 안내가 뜰 수 있어요. 입력창에 “선택한 템플릿으로 만들어 주세요”라고 적혀 있다면 그대로 보내면 돼요.</p></section>
+
+<section><h2>4. 마지막은 에디터에서 고치기</h2><p>완성되면 <b>미리캔버스에서 편집</b>을 눌러요. 글자 몇 개 바꾸려고 다시 만들게 하면 토큰도 시간도 더 들어요.</p><ul><li>문장이 길면 한 줄로 줄이기</li><li>강조색은 한 가지만 남기기</li><li>[확인 필요]라고 적힌 곳 채우기</li><li>숫자와 이름은 원본과 다시 비교하기</li><li>안 쓰는 페이지 지우기</li></ul><p>PPTX나 PDF는 에디터에서 내려받아요.</p></section>
+
+<section><h2>막히면 여기를 보세요</h2>
+<details><summary>커넥터를 추가할 수 없어요</summary><p>클로드 무료 요금제는 커스텀 커넥터를 1개까지만 추가할 수 있어요. 이미 있다면 정리한 뒤 다시 해보세요. 회사 계정이라면 관리자가 추가해줘야 할 수 있어요.</p></details>
+<details><summary>쓸 때마다 허용할지 물어봐요</summary><p>클로드의 기본 설정이에요. 처음에는 확인하면서 쓰고, 익숙해지면 커넥터의 도구 권한에서 바꿀 수 있어요.</p></details>
+<details><summary>무료 템플릿만 나와요</summary><p>미리캔버스 무료 요금제에서는 무료 템플릿만 추천돼요. 그래도 만드는 방법은 똑같아요.</p></details>
+<details><summary>회사 양식 그대로 만들고 싶어요</summary><p>갖고 있는 PPTX나 PDF를 미리캔버스에 사용자 템플릿으로 등록하면 돼요. Pro 요금제 기능이에요.</p></details>
+<details><summary>회사 자료를 넣어도 되나요?</summary><p>넣은 내용은 클로드와 미리캔버스에 전달돼요. 사내 보안 규정을 먼저 확인하고, 고객 이름이나 공개 전 실적은 빼고 만든 뒤 에디터에서 직접 채우는 방법을 추천해요.</p></details></section>
+
+<aside><img src="/kkaebi-mascot.png" alt="깨비AI 도깨비" width="64" height="64"><h2>만들다 막혔다면</h2><p>무료 AI 스터디에서 만든 PPT와 궁금한 점을 나눠보세요.</p><a class="btn kakao" href="https://open.kakao.com/o/pBGckOQi" target="_blank" rel="noopener noreferrer">무료 AI 스터디 참여 ↗</a><a class="more" href="/resources.html">다른 무료 자료 보기</a></aside>
+<footer>2026.12.25 확인. 메뉴 이름과 혜택은 바뀔 수 있어요. 미리캔버스가 만든 공식 안내는 아니에요.<br>참고: <a href="https://help.miricanvas.com/hc/ko/articles/63392842060185" target="_blank" rel="noopener">미리캔버스 헬프센터, Claude에서 연결하기</a> · <a href="https://www.miricanvas.com/ko/features/ai-presentation-mcp" target="_blank" rel="noopener">AI 커넥터 소개</a> · <a href="https://help.miricanvas.com/hc/ko/articles/63454268823065" target="_blank" rel="noopener">Pro 7일 이용권</a></footer></main>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.addEventListener('click',async()=>{const el=document.getElementById(b.dataset.copy);try{await navigator.clipboard.writeText(el.textContent);b.textContent='복사했어요 ✓'}catch{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent=document.execCommand('copy')?'복사했어요 ✓':'길게 눌러 복사하세요'}setTimeout(()=>b.textContent=label,2500)})})</script></body></html>

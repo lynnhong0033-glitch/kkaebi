@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>폰 하네스 설치 안내 · 깨비AI</title>
+<meta name="description" content="클로드 코드로 내 핸드폰을 조작하는 무료 오픈소스 폰 하네스 설치 안내. 세팅 프롬프트와 첫 작업 예시를 복사해서 쓰세요."><meta property="og:title" content="클로드한테 핸드폰 맡기는 방법"><meta property="og:description" content="폰 하네스 설치 순서와 복사해서 쓰는 세팅 프롬프트">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#12151c,#f1f3f7);--soft:light-dark(#525a68,#aab2c0);--line:light-dark(#d5dae3,#2c3340);--blue:#2563eb;--link:light-dark(#0a4fe0,#8db4ff);--pre:light-dark(#eef2fb,#181e29);--warn:light-dark(#fff0b8,#3a2f0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.band{padding:clamp(28px,5vw,60px) max(5vw,16px)}
+.in{max-width:920px;margin:auto}
+#top{background:var(--blue);color:#fff;padding-bottom:0;overflow:hidden}
+#top .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+#top .say{padding-bottom:clamp(28px,5vw,60px)}
+h1{font-size:clamp(34px,6.4vw,52px);line-height:1.12;font-weight:800;letter-spacing:-.03em;margin:0 0 16px}
+#top p{margin:0;font-size:17px;max-width:30em}
+#top svg{width:100%;max-width:330px;display:block;margin:0 auto -1px}
+h2{font-size:26px;line-height:1.25;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
+h3{font-size:18px;margin:22px 0 6px}
+p,ul,ol{margin:0 0 12px;max-width:44em}
+ul,ol{padding-left:22px}li{margin-bottom:6px}
+a{color:var(--link);text-underline-offset:3px}
+button{font:inherit;font-weight:700;min-height:46px;border-radius:10px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+#pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 20px}
+#pick button{border:2px solid var(--line);background:none;color:inherit;padding:8px 6px;line-height:1.3}
+#pick button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.step{border-top:3px solid var(--ink);padding-top:16px;margin-top:40px}
+.copy{background:var(--pre);border-radius:12px;padding:16px;margin:0 0 14px}
+.copy pre{margin:0 0 12px;white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.6}
+.copy button{border:0;background:var(--blue);color:#fff;padding:0 20px}
+code{background:var(--pre);padding:2px 6px;border-radius:5px;font-size:.92em}
+#care{background:var(--warn)}
+#care h2{margin-bottom:16px}
+small{color:var(--soft);font-size:14px;display:block;max-width:50em}
+@media(max-width:600px){#top .in{grid-template-columns:minmax(0,1fr)}#top .say{padding-bottom:0}#top svg{max-width:230px}}
+.site-nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(20px,calc((100% - 1000px)/2));background:#fffffff5;border-bottom:1px solid #e2e8f0;font-weight:600;font-size:14px}.site-nav a{color:#475569;text-decoration:none;white-space:nowrap}.site-nav .site-brand{font-size:21px;font-weight:900;color:#2563eb;display:inline-flex;align-items:center;gap:7px}.site-nav>div{display:flex;gap:24px}
+@media(max-width:520px){.site-nav{flex-wrap:wrap;padding:12px 16px;gap:10px}.site-nav>div{width:100%;justify-content:space-between;gap:8px}.site-nav .site-brand{font-size:18px}.site-nav a{font-size:13px}}
+#join{text-align:center;background:#f7f9fc}#join p{margin-inline:auto}#join .k{display:inline-block;background:#fee500;color:#222;border-radius:10px;padding:12px 20px;font-weight:700;text-decoration:none}#join .m{display:block;margin-top:18px}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="주 메뉴"><a class="site-brand" href="/"><img src="/kkaebi-mascot.png" alt="" width="32" height="32">깨비AI</a><div><a href="/">홈</a><a href="/resources.html">자료실</a><a href="/notes.html">깨비 노트</a><a href="/#games">프로그램</a><a href="https://open.kakao.com/o/pBGckOQi" target="_blank" rel="noopener noreferrer">무료 AI 스터디 ↗</a></div></nav>
+<header class="band" id="top"><div class="in">
+  <div class="say">
+    <h1>클로드한테 핸드폰 맡기는 방법</h1>
+    <p>댓글에 ‘폰’ 남기고 오셨죠? 무료 오픈소스 폰 하네스를 쓰면 클로드 코드가 내 폰 화면을 보고 누르고 입력해요. 폰에는 아무것도 설치하지 않고, 컴퓨터에만 세팅해요.</p>
+  </div>
+  <svg viewBox="0 0 330 300" role="img" aria-label="날씨 앱을 누르는 커서가 있는 휴대폰 화면">
+    <rect x="62" y="16" width="206" height="330" rx="34" fill="#06245f"/>
+    <rect x="72" y="26" width="186" height="320" rx="26" fill="#f4f7ff"/>
+    <rect x="136" y="36" width="58" height="14" rx="7" fill="#06245f"/>
+    <g><rect x="90" y="70" width="66" height="66" rx="16" fill="#ffb400"/><circle cx="123" cy="103" r="15" fill="#fff"/>
+    <rect x="174" y="70" width="66" height="66" rx="16" fill="#00a05a"/><path d="M190 93h34v20h-18l-9 9v-9h-7z" fill="#fff"/>
+    <rect x="90" y="156" width="66" height="66" rx="16" fill="#e6261f"/><path d="M106 176h34v26h-34zM106 184h34" fill="none" stroke="#fff" stroke-width="4"/>
+    <rect x="174" y="156" width="66" height="66" rx="16" fill="#0a4fe0"/><path d="M190 200l10-16 9 11 6-7 10 12z" fill="#fff"/></g>
+    <rect x="90" y="246" width="150" height="38" rx="19" fill="#dbe5ff"/>
+    <circle cx="128" cy="108" r="30" fill="none" stroke="#06245f" stroke-width="4" opacity=".55"/>
+    <path d="M126 106l10 52 12-15 19-3z" fill="#fff" stroke="#06245f" stroke-width="5" stroke-linejoin="round"/>
+  </svg>
+</div></header>
+
+<main class="band"><div class="in">
+  <h2>먼저 내 조합을 고르세요</h2>
+  <div id="pick" role="group" aria-label="기기 조합">
+    <button id="mac" data-k="mac" aria-pressed="true">아이폰 + 맥</button>
+    <button id="and" data-k="and" aria-pressed="false">안드로이드</button>
+    <button id="win" data-k="win" aria-pressed="false">아이폰 + 윈도우</button>
+  </div>
+  <p data-for="win" hidden><b>아이폰 + 윈도우는 아직 실험 단계예요.</b> 컴퓨터의 블루투스에 따라 안 될 수 있어요. 맥이나 안드로이드 폰이 있다면 그쪽을 먼저 써보세요.</p>
+
+  <section class="step">
+    <h2>준비물 확인하기</h2>
+    <ul>
+      <li>컴퓨터에 설치한 <b>클로드 코드</b></li>
+      <li data-for="mac"><b>macOS 15</b> 이상인 맥 (애플 실리콘 또는 T2 칩)</li>
+      <li data-for="mac"><b>iOS 18</b> 이상인 아이폰, 맥과 같은 애플 계정으로 로그인</li>
+      <li data-for="mac">아이폰과 맥 모두 블루투스와 와이파이 켜기</li>
+      <li data-for="and" hidden>안드로이드 폰과 <b>USB 케이블</b> (컴퓨터는 맥, 윈도우 모두 돼요)</li>
+      <li data-for="win" hidden>아이폰과 윈도우 컴퓨터를 <b>같은 와이파이</b>에 연결 (공용 와이파이는 피하세요)</li>
+      <li data-for="win" hidden>블루투스 LE 주변기기 모드를 지원하는 컴퓨터</li>
+    </ul>
+  </section>
+
+  <section class="step">
+    <h2>폰에서 직접 해둘 것</h2>
+    <p>이 단계는 클로드가 대신할 수 없어요.</p>
+    <ol data-for="mac">
+      <li>맥에서 <b>iPhone 미러링</b> 앱을 열고 안내대로 아이폰을 연결해요. 처음 한 번만 하면 돼요.</li>
+      <li>맥의 <b>시스템 설정 → 개인정보 보호 및 보안</b>에서 클로드 코드를 실행하는 앱(터미널 등)에 <b>손쉬운 사용</b>과 <b>화면 기록</b>을 켜요.</li>
+      <li>그 앱을 완전히 껐다가 다시 켜요. 그래야 화면 기록이 적용돼요.</li>
+      <li>아이폰은 <b>잠근 상태</b>로 맥 가까이에 둬요.</li>
+    </ol>
+    <ol data-for="and" hidden>
+      <li><b>설정 → 휴대전화 정보</b>에서 <b>빌드번호</b>를 7번 눌러요. 삼성폰은 그 안의 <b>소프트웨어 정보</b>에 있어요.</li>
+      <li>설정에 새로 생긴 <b>개발자 옵션</b>에서 <b>USB 디버깅</b>을 켜요.</li>
+      <li>케이블로 컴퓨터에 연결하고, 폰에 뜨는 창에서 <b>허용</b>을 눌러요.</li>
+      <li>쓰는 동안에는 폰 잠금을 풀어둬요.</li>
+    </ol>
+    <ol data-for="win" hidden>
+      <li><b>설정 → 손쉬운 사용 → 확대/축소</b>를 켜고 배율을 <b>1배</b>로 맞춰요.</li>
+      <li>다음 단계에서 클로드가 연결 이름을 알려주면 <b>설정 → 블루투스</b>에서 연결해요.</li>
+      <li><b>제어 센터 → 화면 미러링</b>에서 같은 이름을 골라요.</li>
+      <li>쓰는 동안에는 폰 잠금을 풀고 세로로 세워둬요. 한 번에 최대 10분까지 연결돼요.</li>
+    </ol>
+  </section>
+
+  <section class="step">
+    <h2>클로드 코드에 세팅 프롬프트 붙여넣기</h2>
+    <p>복사해서 컴퓨터의 클로드 코드에 그대로 붙여넣으세요. 설치와 연결 확인을 클로드가 이어서 해줘요.</p>
+    <div class="copy"><pre id="setup"></pre><button data-c="setup">프롬프트 복사</button></div>
+    <small>영어 문장은 폰 하네스 공식 세팅 프롬프트이고, 한국어 문장은 안전하게 진행하도록 덧붙인 거예요.</small>
+  </section>
+
+  <section class="step">
+    <h2>보기만 시켜서 연결 확인하기</h2>
+    <div class="copy"><pre id="look">폰 하네스로 지금 내 폰 화면에 뭐가 보이는지 읽어줘. 아무것도 누르거나 입력하지 마.</pre><button data-c="look">복사</button></div>
+    <p>화면 내용을 맞게 말하면 연결된 거예요.</p>
+  </section>
+
+  <section class="step">
+    <h2>가벼운 일부터 맡겨보기</h2>
+    <div class="copy"><pre id="t1">내 폰에서 날씨 앱을 열고 오늘 비 오는지, 기온은 몇 도인지 알려줘.</pre><button data-c="t1">복사</button></div>
+    <div class="copy"><pre id="t2">내 폰 캘린더 앱을 열어서 이번 주 일정을 표로 정리해줘. 일정을 바꾸거나 지우지는 마.</pre><button data-c="t2">복사</button></div>
+    <div class="copy"><pre id="t3">내 폰에서 [앱 이름]을 열고 회원가입 전까지의 화면을 하나씩 눌러봐. 안 눌리는 버튼, 잘린 글자, 이상한 문구를 찾아서 목록으로 알려줘. 가입이나 결제는 하지 마.</pre><button data-c="t3">복사</button></div>
+  </section>
+</div></main>
+
+<section class="band" id="care"><div class="in">
+  <h2>맡기기 전에 꼭 지키세요</h2>
+  <ul>
+    <li><b>은행, 결제, 비밀번호 화면은 맡기지 마세요.</b> 열려 있는 화면 내용은 클로드에게 전달돼요.</li>
+    <li><b>메시지 전송, 주문, 삭제</b>는 마지막 버튼을 누르기 전에 물어보라고 하세요.</li>
+    <li><b>회사 폰</b>이라면 회사 보안 규정을 먼저 확인하세요.</li>
+    <li>설치 중에 <b>깃허브 별 누르기</b>나 <b>클라우드 폰</b>을 권할 수 있어요. 둘 다 안 해도 되고, 클라우드 폰은 무료 크레딧을 쓰고 나면 유료예요.</li>
+    <li data-for="and" hidden>다 쓴 뒤에는 <b>USB 디버깅을 꺼두세요.</b></li>
+    <li data-for="win" hidden>연결된 동안에는 컴퓨터의 다른 프로그램도 폰을 보고 조작할 수 있어요. 끝나면 <b>화면 미러링을 중지</b>하세요.</li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>안 될 때</h2>
+  <h3>클로드가 연결이 안 된다고 해요</h3>
+  <div class="copy"><pre id="fix"></pre><button data-c="fix">복사</button></div>
+  <div data-for="mac">
+    <h3>화면이 까맣게 나와요</h3><p>화면 기록을 켠 뒤 그 앱을 다시 켜지 않은 경우가 많아요. 완전히 종료하고 다시 여세요.</p>
+    <h3>화면은 보이는데 안 눌려요</h3><p>손쉬운 사용 권한이 빠졌는지, 맥에 허용을 묻는 창이 떠 있는지 보세요.</p>
+    <h3>맥과 아이폰의 애플 계정이 달라요</h3><p>iPhone 미러링은 두 기기의 애플 계정이 같아야 연결돼요. 회사 맥이라 계정을 바꾸기 어렵다면 개인 맥이나 안드로이드 폰으로 해보세요.</p>
+    <h3>아이폰이 사용 중이라고 나와요</h3><p>아이폰을 잠그고 다시 해보세요.</p>
+  </div>
+  <div data-for="and" hidden>
+    <h3>폰을 못 찾아요</h3><p>케이블을 다시 꽂고 폰에 허용 창이 떴는지 보세요. 충전만 되는 케이블이면 다른 케이블로 바꿔보세요.</p>
+    <h3>잠겨 있다고 나와요</h3><p>폰 잠금을 직접 풀어주세요. 폰 하네스는 PIN을 입력하지 않아요.</p>
+  </div>
+  <div data-for="win" hidden>
+    <h3>화면 미러링 목록에 안 보여요</h3><p>폰과 컴퓨터가 같은 와이파이인지, 연결 프로그램이 켜져 있는지 보세요.</p>
+  </div>
+  <h3>지우고 싶어요</h3><p>컴퓨터 터미널에서 <code>uv tool uninstall phone-harness</code>를 실행하고, 켜둔 권한을 꺼주세요.</p>
+  <small>2026년 12월 25일 <a href="https://github.com/phone-harness/phone-harness">폰 하네스 공식 문서</a>와 <a href="https://support.apple.com/ko-kr/120421">애플 iPhone 미러링 안내</a>를 보고 정리했어요. 폰 하네스 개발팀이 만든 공식 안내는 아니에요. 업데이트되면 화면이나 순서가 달라질 수 있어요.</small>
+</div></section>
+
+<section class="band" id="join"><div class="in"><h2>설치하다 막혔다면</h2><p>무료 AI 스터디에서 궁금한 점을 나눠보세요.</p><a class="k" href="https://open.kakao.com/o/pBGckOQi" target="_blank" rel="noopener noreferrer">무료 AI 스터디 참여 ↗</a><a class="m" href="/resources.html">다른 무료 자료 보기</a></div></section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const BASE = 'Install or upgrade phone-harness to the latest stable version with uv using Python 3.12, register the skill from `phone-harness skill`, then read https://github.com/phone-harness/phone-harness/blob/main/onboarding.md and walk me through it. Follow https://github.com/phone-harness/phone-harness/blob/main/install.md if setup or connection fails.';
+const KIND = {
+  mac: ['아이폰을 맥에서 쓸 거야.', 'ios'],
+  and: ['안드로이드 폰을 USB로 연결해서 쓸 거야.', 'android'],
+  win: ['아이폰을 윈도우 컴퓨터에서 쓸 거야.', 'ios']
+};
+function pick(k) {
+  for (const b of $('pick').children) b.setAttribute('aria-pressed', b.dataset.k === k);
+  for (const e of document.querySelectorAll('[data-for]')) e.hidden = e.dataset.for !== k;
+  $('setup').textContent = BASE + '\n\n' + KIND[k][0] + ' 한국어로 한 단계씩 안내해줘. uv가 없으면 먼저 설치 방법을 알려주고, 내가 직접 해야 하는 설정이 나오면 멈추고 기다려줘. 클라우드 폰과 깃허브 별 누르기는 건너뛰어줘. 메시지 전송, 결제, 삭제는 내 허락 없이 하지 마.';
+  $('fix').textContent = '`phone-harness doctor ' + KIND[k][1] + '`를 실행해서 뭐가 빠졌는지 확인하고, 내가 해야 할 일을 한국어로 하나씩 알려줘.';
+  try { localStorage.setItem('kind', k); } catch {}
+}
+for (const b of $('pick').children) b.onclick = () => pick(b.dataset.k);
+for (const b of document.querySelectorAll('[data-c]')) b.onclick = async () => {
+  const old = b.dataset.old ||= b.textContent, el = $(b.dataset.c);
+  try { await navigator.clipboard.writeText(el.textContent); b.textContent = '복사했어요'; }
+  catch { getSelection().selectAllChildren(el); b.textContent = document.execCommand('copy') ? '복사했어요' : '길게 눌러 복사하세요'; }
+  setTimeout(() => { b.textContent = old; }, 2000);
+};
+let k = 'mac'; try { k = localStorage.getItem('kind') || k; } catch {}
+pick(KIND[k] ? k : 'mac');
+}
+</script>
+</body>
+</html>
