@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap");
+:root{--m:#d62c4f;--m2:#b8203f;--d:#2c1c20;--rose:#ffeef0;--edge:#eddcdf;--mut:#75626a}
+body{font-family:"Noto Sans KR","Apple SD Gothic Neo",-apple-system,sans-serif;word-break:keep-all}
+.site-nav.site-nav{position:sticky!important;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;margin:0;padding:14px max(20px,calc((100% - 1080px)/2));background:#fff;border:0;border-bottom:1px solid var(--edge);font-size:14px;font-weight:500;line-height:1.5}
+.site-nav.site-nav a{color:var(--d);text-decoration:none;white-space:nowrap;font-weight:500}
+.site-nav.site-nav .site-brand{display:inline-flex;align-items:center;gap:7px;font-size:20px;font-weight:900;color:var(--d)}
+.site-nav.site-nav>div{display:flex;gap:24px}
+.site-nav.site-nav a:hover,.site-nav.site-nav a[aria-current=page]{color:var(--m)}
+.site-nav.site-nav a[aria-current=page]{font-weight:700}
+a:focus-visible,button:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+@media(max-width:600px){.site-nav.site-nav{flex-wrap:wrap;padding:12px 16px;gap:8px}.site-nav.site-nav>div{width:100%;justify-content:space-between;gap:8px}.site-nav.site-nav a{font-size:13px;padding:4px 0}.site-nav.site-nav .site-brand{font-size:18px;padding:0}.site-nav.site-nav img{width:26px;height:26px}}
+@media print{.site-nav.site-nav{display:none!important}}
