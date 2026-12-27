@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🥢 젓가락 게임 - 무쓸모 뚝딱 프로그램</title>
+<title>🥢 젓가락 게임 - 무쓸모 뚝딱 게임</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;900&family=Outfit:wght@400;700;900&display=swap');
   :root{--me:#ff6b35;--cpu:#2dd4a8;--gold:#fbbf24;--red:#ef4444;--bg:#08080f;--card:#141422;--border:#ffffff14;--dim:#5a5a72;--muted:#3a3a4e;}
@@ -371,7 +371,7 @@
 <div id="tutorial">
   <div class="tut-c">
     <div class="tut-t">🥢 젓가락 게임</div>
-    <p class="tut-s">무쓸모 뚝딱 프로그램 #1</p>
+    <p class="tut-s">무쓸모 뚝딱 게임 #1</p>
     <div class="rg">
       <div class="rc"><div class="rn">1</div><div class="rv"><span class="rvn" style="color:var(--me)">☝️1</span>&nbsp;<span class="rvn" style="color:var(--me)">☝️1</span></div><div class="rt"><div class="rt-t">양손 1개씩 시작</div><div class="rt-d">검지를 하나씩 펴고 시작</div></div></div>
       <div class="rc"><div class="rn">2</div><div class="rv"><span class="rvn" style="color:var(--me)">2</span><span class="rvs">+</span><span class="rvn" style="color:var(--cpu)">1</span><span class="rvs">=</span><span class="rvn" style="color:var(--cpu)">3</span></div><div class="rt"><div class="rt-t">터치 = 숫자 합산</div><div class="rt-d">내 손가락 수가 상대에 더해짐</div></div></div>
@@ -1453,7 +1453,7 @@ function toggleShare() { document.getElementById('shareModal').classList.toggle(
 function getShareUrl() { return window.location.href; }
 function getShareText() {
   const scoreText = scores.me + scores.cpu > 0 ? ` (전적: ${scores.me}승 ${scores.cpu}패)` : '';
-  return `🥢 젓가락 게임${scoreText} - 무쓸모 뚝딱 프로그램 by KKAEBI`;
+  return `🥢 젓가락 게임${scoreText} - 무쓸모 뚝딱 게임 by KKAEBI`;
 }
 
 function shareKakao() {
