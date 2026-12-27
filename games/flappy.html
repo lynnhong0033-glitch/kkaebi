@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>플래피 깨비 — KKAEBI</title>
+<title>플래피 깨비 — LYNN</title>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Outfit:wght@400;800;900&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
@@ -442,13 +442,13 @@ function toggleShare() { document.getElementById('shareModal').classList.toggle(
 function getShareUrl() { return window.location.href; }
 function getShareText() {
   const extra = currentMode==='pushup' ? ` (푸시업 ${pushupCount}회!)` : '';
-  return `👹 플래피 깨비에서 ${score}점${extra} 도전해봐! - KKAEBI`;
+  return `👹 플래피 깨비에서 ${score}점${extra} 도전해봐! - LYNN`;
 }
 function shareKakao() {
   if (window.Kakao && Kakao.isInitialized()) {
     Kakao.Share.sendDefault({
-      objectType:'feed', content:{title:'👹 플래피 깨비 - KKAEBI', description:getShareText(),
-      imageUrl:'https://kkaebi-iota.vercel.app/image/깨비AI프로필.jpg',
+      objectType:'feed', content:{title:'👹 플래피 깨비 - LYNN', description:getShareText(),
+      imageUrl:'https://kkaebi-iota.vercel.app/lynn-profile.jpg',
       link:{mobileWebUrl:getShareUrl(),webUrl:getShareUrl()}},
       buttons:[{title:'도전하기',link:{mobileWebUrl:getShareUrl(),webUrl:getShareUrl()}}]
     });

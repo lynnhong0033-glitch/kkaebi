@@ -1453,7 +1453,7 @@ function toggleShare() { document.getElementById('shareModal').classList.toggle(
 function getShareUrl() { return window.location.href; }
 function getShareText() {
   const scoreText = scores.me + scores.cpu > 0 ? ` (전적: ${scores.me}승 ${scores.cpu}패)` : '';
-  return `🥢 젓가락 게임${scoreText} - 무쓸모 뚝딱 게임 by KKAEBI`;
+  return `🥢 젓가락 게임${scoreText} - 무쓸모 뚝딱 게임 by LYNN`;
 }
 
 function shareKakao() {
@@ -1461,9 +1461,9 @@ function shareKakao() {
     Kakao.Share.sendDefault({
       objectType: 'feed',
       content: {
-        title: '🥢 젓가락 게임 - KKAEBI',
+        title: '🥢 젓가락 게임 - LYNN',
         description: getShareText(),
-        imageUrl: 'https://kkaebi.vercel.app/image/깨비AI프로필.jpg',
+        imageUrl: 'https://kkaebi-iota.vercel.app/lynn-profile.jpg',
         link: {
           mobileWebUrl: getShareUrl(),
           webUrl: getShareUrl(),
