@@ -10,3 +10,10 @@ body{font-family:"Noto Sans KR","Apple SD Gothic Neo",-apple-system,sans-serif;w
 a:focus-visible,button:focus-visible{outline:3px solid var(--m);outline-offset:3px}
 @media(max-width:600px){.site-nav.site-nav{flex-wrap:wrap;padding:12px 16px;gap:8px}.site-nav.site-nav>div{width:100%;justify-content:space-between;gap:8px}.site-nav.site-nav a{font-size:13px;padding:4px 0}.site-nav.site-nav .site-brand{font-size:18px;padding:0}.site-nav.site-nav img{width:26px;height:26px}}
 @media print{.site-nav.site-nav{display:none!important}}
+.ic{width:20px;height:20px;fill:currentColor;flex-shrink:0}
+.float-chat.float-chat{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:900;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 20px 0 16px;border-radius:26px;background:#fee500;color:#222;font-size:15px;font-weight:700;line-height:1;text-decoration:none;box-shadow:0 6px 20px #2c1c2033}
+.float-chat.float-chat:hover{background:#f5db00}.float-chat .ic{width:26px;height:26px}
+body{padding-bottom:84px!important}
+@media(max-width:600px){.float-chat.float-chat{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:48px;font-size:14px;padding:0 16px 0 13px}}
+@media print{.float-chat.float-chat{display:none!important}body{padding-bottom:0!important}}
+.site-nav.site-nav .site-brand{gap:9px;letter-spacing:.01em}.site-nav.site-nav .site-brand span{font-size:14px;font-weight:700;letter-spacing:-.02em;color:var(--m)}
